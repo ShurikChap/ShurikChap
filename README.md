@@ -1,5 +1,5 @@
 ## Hi there 👋
-# I code in **Letters**, **Numbers** and **Special Symbols**
+# I code in **Letters**, **Numbers** and in **Special Symbols**.
 
 ## Contributions
 - [Augl Menu](https://github.com/auratech0/au-glitched-lobbies)
